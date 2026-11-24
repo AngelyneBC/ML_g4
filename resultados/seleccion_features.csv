@@ -1,4 +1,4 @@
 experimento,modelo,k elegido,total features,CV F1 con selección,CV F1 sin selección,diferencia
-Dropout: todas las variables,mlp,66,132,0.7204 ± 0.0203,0.7034 ± 0.0257,0.0171
-Obesity: con Height y Weight,hgb,15,30,0.9627 ± 0.0055,0.9696 ± 0.0055,-0.0069
-Obesity: sin Height ni Weight,hgb,13,28,0.7484 ± 0.0185,0.8393 ± 0.0357,-0.091
+Dropout: todas las variables,svm,77,132,0.7275 ± 0.0102,0.7239 ± 0.0090,0.0036
+Obesity: con Height y Weight,hgb,30,30,0.9720 ± 0.0034,0.9720 ± 0.0034,0.0
+Obesity: sin Height ni Weight,hgb,28,28,0.8432 ± 0.0315,0.8432 ± 0.0315,0.0
